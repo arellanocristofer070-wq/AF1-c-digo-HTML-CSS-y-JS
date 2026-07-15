@@ -1,0 +1,123 @@
+/*Comentario*/
+
+p{
+    background-color: chartreuse;
+}
+
+h1{
+    background-color: cadetblue;
+}
+
+h2{
+    background-color: blueviolet;
+}
+
+/*selector por clase*/
+.letraRoja{
+    color: red;
+    background-color: yellow;
+}
+
+
+/*selector por id*/
+#tituloPrincipal{
+background-color: azure;
+border-style: dashed;
+border-radius: 20px;
+border-color: black;
+font-size: 100px;
+text-align: center;
+padding: 50px;
+margin-right: 100px;
+line-height: 80px;
+}
+
+.formularioProfesional {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 10px dashed #ad9dee7;
+    border-radius: 8px;
+    box-shadow: 0 10px 50px rgba(197, 63, 63, 0.12);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.letraRoja label {
+    display: block;
+    margin: 15px 0 6px;
+    color: #243447;
+    font-weight: bold;
+}
+
+.formularioProfesional{
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border: 10px dashed #d9dee7;
+  border-radius: 8px;
+  box-shadow: 0 10px 50px rgba(197, 63, 63, 0.12);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.formularioProfesional label {
+    display: block;
+    margin: 15px 0 6px;
+    color: #243447;
+    font-weight: bold;
+}
+
+.formularioProfesional input {
+    margin: 4px 6px 10px 0;
+    padding: 9px 10px;
+    border: 1px solid #b9c2cf;
+    border-radius: 15px;
+}
+
+.formularioProfesional .fixwidth{
+  min-width: 450px;
+}
+
+.formularioProfesional .botonEnviar{
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background-color: #2d6cdf;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: grab;
+  font-weight: bold;
+}
+
+.formularioProfesional .botonEnviar:hover{
+  background-color: red;
+}
+
+.Avatar{
+  width: 300px;
+  height: 259px;
+  background-color: yellow;
+  border-radius: 50%;
+  border-style: double;
+  padding: 10px;
+}
+
+
+.avatar:hover{
+width: 300px;
+height: 259px;
+background-color: aquamarine;
+border-radius: 100;
+border-style: double;
+padding: 10px;
+transform: scale(1.1);
+transition: all 0.3s ease-in-out;
+}
+
+
+
+.mensajeVisible{
+  color: brown;
+}
